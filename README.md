@@ -5,7 +5,6 @@ It uses MediaPipe for hand landmark detection and OpenCV for video processing.
 
 ## Features
 - Real-time hand detection
-- 21 hand landmarks tracking
 - Gesture recognition:
   - Open Palm
   - Fist
